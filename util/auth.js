@@ -1,6 +1,7 @@
 import axios from "axios";
+import {API_KEY} from '@env';
 
-const API_KEY = 'AIzaSyDolCK5Rnl3t4yDHo3PQjWSkO2tseXBFqM';
+const API_KEY = API_KEY;
 
 async function authenticate(mode, email, password) {
     const url = `https://identitytoolkit.googleapis.com/v1/accounts:${mode}?key=${API_KEY}`;
